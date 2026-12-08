@@ -4,7 +4,11 @@ Use the **Select, move, copy** tool (`M`) to move part of a design, duplicate a 
 
 ## Selecting
 
-With the Select tool, drag a rectangle on the chart. A dashed box shows the selection. It includes:
+With the Select tool, drag a rectangle on the chart. A dashed box shows the selection.
+
+![The cardinal's body selected with a dashed box, with the Selection panel in the sidebar](https://raw.githubusercontent.com/MaxNoStar/cross-stitch-studio/main/docs/screenshots/designer-selection.png)
+
+The selection includes:
 
 - Full stitches and partial stitches.
 - Backstitch, straight stitches and lazy daisies.
@@ -25,6 +29,8 @@ With the Select tool, drag a rectangle on the chart. A dashed box shows the sele
 You can paste the same copy many times. Each paste needs another `Ctrl+V`. While a paste is following the mouse, `F` and `Shift+F` flip it before you place it.
 
 ## The Selection panel
+
+![The Selection panel: Copy, Cut, Paste, Clear, Flip left/right and Flip top/bottom](https://raw.githubusercontent.com/MaxNoStar/cross-stitch-studio/main/docs/screenshots/selection-panel.png)
 
 When the Select tool is on, a **Selection** panel appears at the bottom of the right-hand sidebar. Its buttons do the same as the keys: **Copy**, **Cut**, **Paste**, **Clear**, **Flip ↔** (left/right) and **Flip ↕** (top/bottom). Use them if you prefer clicking, or on a tablet without a keyboard.
 
