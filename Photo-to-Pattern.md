@@ -23,7 +23,7 @@ Photo to Pattern turns a picture into a cross stitch chart using real DMC colour
 | **Crop** | Whole picture / Square (center) | **Square** cuts the middle square out of the picture, which suits round hoops. |
 | **Width in stitches** | 20–250 (80) | How many stitches across. The height follows the picture's shape, shown as "80 (60 tall)". More stitches give more detail, but a bigger, slower project. |
 | **Fit the hoop automatically** | on | Sets the width so the pattern is the largest rectangle that fits in your hoop. This can go above 250 for big hoops on fine fabric. Moving the width slider turns it off. |
-| **Number of colors** | 2–60 (16) | How many DMC threads to use. |
+| **Number of colors** | 2–80 (16) | How many DMC threads to use. |
 | **Brightness** | −40 to 40 (0) | Lightens or darkens the whole picture. |
 | **Contrast** | −40 to 60 (0) | Increases or reduces the difference between light and dark. |
 | **Color boost** | −50 to 80 (10) | Makes colours more or less vivid. A little boost helps, because the averaging of each stitch tends to dull colours. |

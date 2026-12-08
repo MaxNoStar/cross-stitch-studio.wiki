@@ -1,6 +1,6 @@
 # Selection, Copy and Paste
 
-Use the **Select, move, copy** tool (`M`) to move part of a design, duplicate a motif, or copy stitches between designs.
+Use the **Select, move, copy** tool (`M`) to move part of a design, duplicate a motif, flip part of a design, or copy stitches between designs.
 
 ## Selecting
 
@@ -19,9 +19,16 @@ With the Select tool, drag a rectangle on the chart. A dashed box shows the sele
 | **Cut** | `Ctrl+X`: copies, then clears the area |
 | **Paste** | `Ctrl+V`. A preview follows the mouse, centred on the cursor. Click to place it, or press `Esc` to cancel. |
 | **Clear** | `Delete` or `Backspace` removes everything in the selection |
+| **Flip** | `F` flips the selection left/right in place, `Shift+F` flips it top/bottom. Each flip is a single undo step. |
 | **Deselect** | `Esc`, or start a new selection |
 
-You can paste the same copy many times. Each paste needs another `Ctrl+V`.
+You can paste the same copy many times. Each paste needs another `Ctrl+V`. While a paste is following the mouse, `F` and `Shift+F` flip it before you place it.
+
+## The Selection panel
+
+When the Select tool is on, a **Selection** panel appears at the bottom of the right-hand sidebar. Its buttons do the same as the keys: **Copy**, **Cut**, **Paste**, **Clear**, **Flip ↔** (left/right) and **Flip ↕** (top/bottom). Use them if you prefer clicking, or on a tablet without a keyboard.
+
+Flipping swaps partial stitches correctly: a `/` half stitch becomes `\`, and a top-left quarter becomes top-right. Backstitch, knots and beads in the area flip with it.
 
 ## Copying between designs
 
@@ -37,6 +44,6 @@ The copy is kept by the app, not the system clipboard, so you can't paste it int
 
 ## Tips
 
-- **To flip or rotate part of a design**, copy it into a new design, use **Canvas → Flip** or **Rotate**, then copy it back. Those commands work on the whole canvas.
+- **To rotate part of a design**, copy it into a new design, use **Canvas → Rotate**, then copy it back. Rotate works on the whole canvas.
 - **To repeat a border motif**, draw it once, copy it, and paste it along the edge. Use the rulers, which are numbered every 10 stitches, to line the copies up.
-- Mirror modes don't apply to paste. To make a symmetric copy, paste and then flip it as above.
+- Mirror modes don't apply to paste. To make a symmetric copy, press `Ctrl+V`, then `F` to flip the paste, and click to place it.

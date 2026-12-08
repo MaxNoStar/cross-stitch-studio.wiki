@@ -42,6 +42,8 @@ Filled rectangle, filled oval, long straight stitch, lazy daisy and bead have no
 | `Ctrl`+`X` | Cut the selection |
 | `Ctrl`+`V` | Paste (click to place) |
 | `Delete` or `Backspace` | Clear the selection |
+| `F` | Flip the selection, or a paste, left/right |
+| `Shift`+`F` | Flip the selection, or a paste, top/bottom |
 | `Esc` | Finish a backstitch line, cancel a paste, or clear the selection |
 
 ## View

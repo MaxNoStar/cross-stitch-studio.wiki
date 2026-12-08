@@ -20,7 +20,7 @@ Before you draw, click a thread in **Threads in this design** to choose the colo
 | **Circle / oval** | `O` | Drag across the box the oval should fit in. |
 | **Filled circle / oval** | | The same, filled in. |
 | **Words** | `T` | Click to place text. See [Text and Lettering](Text-and-Lettering). |
-| **Select, move, copy** | `M` | Drag to select an area. See [Selection, Copy and Paste](Selection-Copy-Paste). |
+| **Select, move, copy** | `M` | Drag to select an area, then move, copy, cut, clear or flip it. A Selection panel with buttons appears in the sidebar. See [Selection, Copy and Paste](Selection-Copy-Paste). |
 | **Move the view** | `H`, or hold `Space` | Drag to move around the chart. |
 
 Shape tools show a preview while you drag. Nothing is stitched until you let go.

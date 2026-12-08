@@ -60,7 +60,7 @@ In the thread panel, select the thread and click **Change to…**. Or use **Fill
 Select a thread and use **Merge into…** to fold it into a similar one.
 
 **How do I flip or rotate only part of the design?**
-The Canvas menu flips and rotates the whole design. To change part of it, copy it into a new design, flip or rotate it there, and copy it back. See [Selection, Copy and Paste](Selection-Copy-Paste).
+To flip part of it, select the area with the Select tool (`M`) and press `F` (left/right) or `Shift+F` (top/bottom), or use the Flip buttons in the Selection panel. The Canvas menu flips and rotates the whole design. To rotate only part of it, copy it into a new design, rotate it there, and copy it back. See [Selection, Copy and Paste](Selection-Copy-Paste).
 
 ## Sizing
 

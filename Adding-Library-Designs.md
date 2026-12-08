@@ -47,7 +47,7 @@ CS.registerDesign({
 | `legend` | yes | Maps each grid character to a DMC number, as a string: `'321'`, `'White'`, `'E3821'` |
 | `grid` | yes | Rows of characters, one per stitch. `.` means no stitch. |
 | `backstitch` | no | `[x1, y1, x2, y2, 'dmc']` lines |
-| `knots` | no | `[x, y, 'dmc']` French knots |
+| `knots` | no | `[x, y, 'dmc']` French knots, or `[x, y, 'dmc', 'bead']` beads |
 | `note` | no | A short note shown in the pattern window |
 
 ### The grid
@@ -66,6 +66,7 @@ Coordinates count from the **top-left corner of the grid**, in stitches.
 - `0, 0` is the top-left corner of the first square.
 - Whole numbers are the corners of squares. `.5` is the middle of a square edge or of the square itself.
 - So `[6.5, 5.5, '310']` puts a knot in the centre of the square in column 7, row 6 (counting from 1).
+- Add `'bead'` as a fourth value for a seed bead instead of a knot: `[6.5, 5.5, '310', 'bead']`. `'french'` is also accepted and is the default.
 - `[0, 0, 2, 0, '310']` is a backstitch along the top edge of the first two squares.
 
 ### Tags
@@ -107,7 +108,7 @@ Then run `node build.mjs`, open `CrossStitchStudio.html`, and find your design i
 
 ### Limitations
 
-- Library designs support full stitches, backstitch and French knots. The validator doesn't accept beads, partial stitches, straight stitches or lazy daisies in library designs. You can still use them in the Designer and in saved designs.
+- Library designs support full stitches, backstitch, French knots and beads. The validator doesn't accept partial stitches, straight stitches or lazy daisies in library designs. You can still use them in the Designer and in saved designs.
 - Keep designs to a sensible size. Most library designs are 20 to 64 stitches across.
 
 ### Tips for drawing a design
