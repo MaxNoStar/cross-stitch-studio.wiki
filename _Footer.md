@@ -1,0 +1,1 @@
+[Open Cross Stitch Studio](https://maxnostar.github.io/cross-stitch-studio/) · [Download](https://github.com/MaxNoStar/cross-stitch-studio/releases) · [Report a problem](https://github.com/MaxNoStar/cross-stitch-studio/issues) · MIT License · DMC is a trademark of DMC; this project is not affiliated with DMC.
